@@ -37,6 +37,12 @@ Faço site para quem precisa de presença digital de verdade — e entrego no ar
 
 → **[carlossistemas.com.br](https://carlossistemas.com.br)**
 
+### Clínica Cálamo — site de clínica com agendamento
+
+Projeto autoral (marca fictícia): um site completo de clínica de saúde, da identidade ao deploy — logo em SVG, paleta própria, hero com efeito de **papel rasgado desenhado em Canvas 2D** e um **sistema de agendamento online** em 4 passos (serviço → calendário de datas reais → dados → confirmação).
+
+→ **[Ver no ar](https://carlossistemas.com.br/exemplos/calamo)**
+
 ---
 
 ## Stack
